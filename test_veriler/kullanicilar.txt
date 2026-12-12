@@ -1,0 +1,7 @@
+ADMIN;1;Yönetici;admin@eticaret.com;admin123
+SATICI;2;Mehmet Yılmaz;tekno@eticaret.com;1234;TeknoDünya;ONAYLANDI
+SATICI;3;Zeynep Kaya;moda@eticaret.com;1234;ModaButik;ONAYLANDI
+SATICI;4;Ahmet Demir;kitap@eticaret.com;1234;KitapKurdu;ONAYLANDI
+SATICI;5;Elif Şahin;yeni@eticaret.com;1234;YeniMağaza;ONAYLANDI
+MUSTERI;6;Ali Veli;ali@mail.com;1234;8780.0
+MUSTERI;7;Ayşe Çelik;ayse@mail.com;1234;3000.0

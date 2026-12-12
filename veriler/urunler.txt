@@ -1,0 +1,10 @@
+Elektronik;1;Akıllı Telefon;15000.0;8;2;24
+Elektronik;2;Dizüstü Bilgisayar;32000.0;5;2;24
+Elektronik;3;Kablosuz Kulaklık;1200.0;25;2;12
+Elektronik;4;Akıllı Saat;4500.0;8;2;12
+Giyim;5;Pamuklu Tişört;250.0;45;3;M
+Giyim;6;Kot Pantolon;650.0;28;3;L
+Giyim;7;Kışlık Mont;2200.0;12;3;XL
+Kitap;8;Suç ve Ceza;180.0;20;4;Dostoyevski
+Kitap;9;Java ile Programlama;420.0;15;4;Deitel
+Kitap;10;Simyacı;120.0;3;4;Paulo Coelho

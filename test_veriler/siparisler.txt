@@ -1,0 +1,6 @@
+SIPARIS;1;6;1796209135225;TR587336
+KALEM;1;Elektronik;1;Akıllı Telefon;15000.0;9;2;24
+KALEM;2;Giyim;5;Pamuklu Tişört;250.0;48;3;M
+KALEM;3;Kitap;8;Suç ve Ceza;180.0;17;4;Dostoyevski
+SIPARIS;2;6;1796209135244;TR696424
+KALEM;1;Kitap;10;Simyacı;120.0;2;4;Paulo Coelho
