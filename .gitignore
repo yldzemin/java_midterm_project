@@ -1,0 +1,3 @@
+# Derleme çıktıları (her derlemede yeniden oluşur)
+target/
+out/
