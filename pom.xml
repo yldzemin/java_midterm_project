@@ -50,7 +50,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                    <!-- modül adı / ana sınıf (Main.java Aşama 3'te eklenecek) -->
+                    <!-- modül adı / ana sınıf -->
                     <mainClass>eticaret/eticaret.Main</mainClass>
                 </configuration>
             </plugin>

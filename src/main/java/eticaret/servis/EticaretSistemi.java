@@ -9,7 +9,7 @@ import eticaret.model.Urun;
 
 // Üç servisi ve dosya işlemlerini bir arada tutar.
 // Uygulama açılınca verileri dosyalardan yükler; bir değişiklik olunca verileriKaydet() çağrılır.
-// (Aşama 3'te Main sınıfı bu sınıftan tek bir nesneyi static alanda tutacak, tüm ekranlar onu kullanacak.)
+// (Main sınıfı bu sınıftan tek bir nesneyi static alanda tutar, tüm ekranlar onu kullanır.)
 public class EticaretSistemi {
 
     private DosyaIslemleri dosya;

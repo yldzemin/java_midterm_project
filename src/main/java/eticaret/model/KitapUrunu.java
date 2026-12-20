@@ -1,7 +1,6 @@
 package eticaret.model;
 
 // KAVRAM: Kalıtım – KitapUrunu Urun'dan türer ama Indirimli arayüzünü UYGULAMAZ.
-// Bu yüzden "kitap instanceof Indirimli" false döner; kitaplara indirim butonu çıkmaz.
 public class KitapUrunu extends Urun {
 
     public static final double KARGO_UCRETI = 15;

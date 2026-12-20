@@ -23,7 +23,7 @@ public class Siparis implements Kaydedilebilir {
     private ArrayList<AltSiparis> altSiparisler;
 
     // Sepetten yeni sipariş oluşturur: sepeti satıcılara göre alt siparişlere böler.
-    // (Stok ve bakiye kontrolleri Aşama 2'de SiparisYonetimi'nde yapılacak.)
+    // (Stok ve bakiye kontrolleri SiparisYonetimi.siparisVer() içinde yapılır.)
     public Siparis(Musteri musteri, Sepet sepet) {
         sonId++;
         this.id = sonId;

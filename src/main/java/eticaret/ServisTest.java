@@ -18,7 +18,7 @@ import eticaret.servis.KullaniciYonetimi;
 import eticaret.servis.SiparisYonetimi;
 import eticaret.servis.UrunYonetimi;
 
-// Aşama 2 konsol testi: servis sınıfları + dosyaya kaydet/oku.
+// Konsol testi: servis sınıfları + dosyaya kaydet/oku.
 // Gerçek "veriler" klasörünü bozmamak için "test_veriler" klasörünü kullanır ve her çalışmada sıfırlar.
 public class ServisTest {
 
@@ -116,7 +116,7 @@ public class ServisTest {
         }
     }
 
-    // KAVRAM: instanceof – Aşama 3'te giriş ekranı da bu şekilde karar verecek.
+    // KAVRAM: instanceof – giriş ekranı da (GirisController) aynı şekilde karar verir.
     static String acilacakEkran(Kullanici k) {
         if (k instanceof Musteri) {
             return "Müşteri ana ekranı";

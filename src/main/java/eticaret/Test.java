@@ -21,7 +21,7 @@ import eticaret.model.Satici;
 import eticaret.model.Siparis;
 import eticaret.model.Urun;
 
-// Aşama 1 konsol testi: model sınıflarındaki NYP kavramlarını tek tek dener.
+// Konsol testi: model sınıflarındaki NYP kavramlarını tek tek dener.
 // Sunumda konsoldan göstermek için her bölüm bir başlıkla başlar.
 public class Test {
 
@@ -248,7 +248,7 @@ public class Test {
         } catch (StokYetersizException e) {
             System.out.println("Hata: " + e.getMessage());
         }
-        System.out.println("(urunAra(...) overloading örnekleri Aşama 2'de UrunYonetimi'nde.)");
+        System.out.println("(urunAra(...) overloading örnekleri UrunYonetimi sınıfında, testi ServisTest'te.)");
     }
 
     // ------------------------------------------------------------------
@@ -337,7 +337,7 @@ public class Test {
         try {
             sepetiDoldur();
             Siparis siparis = new Siparis(ali, ali.getSepet());
-            // Aşama 2'de bu adımları SiparisYonetimi.siparisVer() yapacak:
+            // Uygulamada bu adımları SiparisYonetimi.siparisVer() yapar; burada elle deniyoruz:
             ali.bakiyedenDus(siparis.toplamTutar());
             stoklariDusur(siparis);
             ali.siparisEkle(siparis);

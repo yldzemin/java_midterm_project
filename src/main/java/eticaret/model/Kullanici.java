@@ -31,7 +31,7 @@ public abstract class Kullanici implements Kaydedilebilir {
     }
 
     // KAVRAM: Constructor overloading – aynı isimde, farklı parametreli ikinci constructor.
-    // Dosyadan okurken (Aşama 2) kullanıcının eski ID'si korunsun diye ID'yi dışarıdan alır.
+    // Dosyadan okurken kullanıcının eski ID'si korunsun diye ID'yi dışarıdan alır.
     protected Kullanici(int id, String ad, String email, String sifre) {
         this.id = id;
         // Sayaç, dosyadan okunan en büyük ID'nin gerisinde kalmasın (yeni kullanıcılar çakışmasın).
@@ -87,7 +87,6 @@ public abstract class Kullanici implements Kaydedilebilir {
         this.email = email.trim().toLowerCase();
     }
 
-    // Şifre dosyaya kaydedilirken lazım olduğu için getter'ı var.
     public String getSifre() {
         return sifre;
     }

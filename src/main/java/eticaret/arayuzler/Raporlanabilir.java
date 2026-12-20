@@ -1,7 +1,7 @@
 package eticaret.arayuzler;
 
 // KAVRAM: Interface – rapor üretebilen sınıflar bu arayüzü uygular.
-// Satici (kendi satış raporu) ve ileride SiparisYonetimi (platform raporu) uygular.
+// Satici (kendi satış raporu) ve SiparisYonetimi (platform raporu) uygular.
 public interface Raporlanabilir {
 
     // KAVRAM: final sabit – platformun her satıştan aldığı komisyon oranı (%10).

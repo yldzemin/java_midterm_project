@@ -5,7 +5,7 @@ package eticaret.arayuzler;
 public interface Kaydedilebilir {
 
     // KAVRAM: Arayüzde sabit – arayüzdeki değişkenler otomatik olarak public static final'dır.
-    // Dosyadaki bir satırda alanları birbirinden ayırmak için kullanılır. Ör: "MUSTERI;1;Ali;ali@mail.com;1234"
+    // Dosyadaki bir satırda alanları birbirinden ayırmak için kullanılır.
     String AYIRAC = ";";
 
     // Arayüzdeki metotlar otomatik olarak public abstract'tır: gövdesi yoktur,

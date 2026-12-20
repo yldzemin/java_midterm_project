@@ -81,15 +81,22 @@ public class UrunYonetimi {
     // 1) Kelime ile arama: ürün adında VEYA kategorisinde geçiyorsa bulunur (büyük/küçük harf fark etmez).
     public ArrayList<Urun> urunAra(String kelime) {
         ArrayList<Urun> sonuc = new ArrayList<Urun>();
-        String aranan = kelime.trim().toLowerCase();
+        String aranan = kucukHarfYap(kelime.trim());
         for (Urun u : satistakiUrunler()) {
-            boolean adindaVar = u.getAd().toLowerCase().contains(aranan);
-            boolean kategorisindeVar = u.getKategori().toLowerCase().contains(aranan);
+            boolean adindaVar = kucukHarfYap(u.getAd()).contains(aranan);
+            boolean kategorisindeVar = kucukHarfYap(u.getKategori()).contains(aranan);
             if (adindaVar || kategorisindeVar) {
                 sonuc.add(u);
             }
         }
         return sonuc;
+    }
+
+    // Aramada büyük/küçük harf farkını kaldırır. toLowerCase(), I ve İ harflerini bilgisayarın diline göre
+    // farklı çevirir; bu yüzden önce İ, I ve ı harflerinin hepsini i yapıyoruz.
+    // Ör: "KİTAP", "KITAP" ve "Kitap" → "kitap"
+    private String kucukHarfYap(String metin) {
+        return metin.replace('İ', 'i').replace('I', 'i').replace('ı', 'i').toLowerCase();
     }
 
     // 2) Fiyat aralığı ile arama: minFiyat <= fiyat <= maxFiyat
