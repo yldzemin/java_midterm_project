@@ -1,4 +1,0 @@
-SIPARIS;1;6;1796209868493;TR475530
-KALEM;2;Elektronik;1;Akıllı Telefon;15000.0;8;2;24
-KALEM;2;Giyim;6;Kot Pantolon;650.0;28;3;L
-KALEM;5;Giyim;5;Pamuklu Tişört;250.0;45;3;M
