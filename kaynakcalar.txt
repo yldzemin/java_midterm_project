@@ -37,3 +37,4 @@ Kullanıldığı yerler:
 - Java uygulaması: Sınıf tasarımı ve kodların yazımında yararlanıldı.
 - Web sürümü: web/ klasöründeki HTML, CSS ve JavaScript ekranlarının yazımı,
   test edilmesi ve yayınlanması.
+- Belgeler: README.md, KAVRAMLAR.md ve UML.md dosyalarının yazımı.
