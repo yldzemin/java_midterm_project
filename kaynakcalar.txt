@@ -1,0 +1,39 @@
+KAYNAKÇA
+Proje: Çok Satıcılı E-Ticaret Platformu (Java - Nesne Yönelimli Programlama)
+
+
+1) DERS MATERYALLERİ
+
+- NYP Hafta 1: Java temelleri
+- Hafta 3, Slide01: Sınıf ve nesne
+- NYP_4, Slide02: Kalıtım ve çok biçimlilik
+- Hafta 3.1, Slide03: İstisna yönetimi ve dosya işlemleri
+- Slide04, JavaInterface: Soyut sınıf ve arayüz
+- Slide05, NYP_JavaFx: Olay tabanlı programlama ve JavaFX
+
+
+2) KULLANILAN ARAÇLAR VE KÜTÜPHANELER
+
+- JavaFX 21 (masaüstü arayüzü): https://openjfx.io
+- Apache Maven (derleme ve çalıştırma): https://maven.apache.org
+- javafx-maven-plugin: https://github.com/openjfx/javafx-maven-plugin
+- CheerpJ 5.0 (Java sınıflarını tarayıcıda çalıştırma, sadece web sürümü): https://cheerpj.com
+- GitHub Pages (web sürümünün yayınlanması): https://pages.github.com
+
+
+3) YARARLANILAN BELGELER (erişim: 20.12.2026)
+
+- CheerpJ, "Run a Java Library": https://cheerpj.com/docs/getting-started/Java-library
+- CheerpJ, "Library mode": https://cheerpj.com/docs/guides/library-mode
+- CheerpJ, "Filesystem": https://cheerpj.com/docs/guides/File-System-support
+- CheerpJ, "Licensing": https://cheerpj.com/docs/licensing
+
+
+4) YAPAY ZEKA KULLANIMI
+
+Araç: Claude, Gemini, Kimi
+
+Kullanıldığı yerler:
+- Java uygulaması: Sınıf tasarımı ve kodların yazımında yararlanıldı.
+- Web sürümü: web/ klasöründeki HTML, CSS ve JavaScript ekranlarının yazımı,
+  test edilmesi ve yayınlanması.
