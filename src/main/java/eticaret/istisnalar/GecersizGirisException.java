@@ -1,6 +1,6 @@
 package eticaret.istisnalar;
 
-// KAVRAM: Özel istisna – yanlış email/şifre girildiğinde fırlatılır (checked).
+// KAVRAM: Özel istisna – girişte veya kayıtta bilgi hatalıysa fırlatılır, ör. "Şifre hatalı!" (checked).
 public class GecersizGirisException extends Exception {
 
     public GecersizGirisException(String mesaj) {

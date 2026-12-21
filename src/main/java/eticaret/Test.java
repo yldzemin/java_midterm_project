@@ -22,7 +22,7 @@ import eticaret.model.Siparis;
 import eticaret.model.Urun;
 
 // Konsol testi: model sınıflarındaki NYP kavramlarını tek tek dener.
-// Sunumda konsoldan göstermek için her bölüm bir başlıkla başlar.
+// Her bölüm bir başlıkla başlar; çıktıda hangi kavramın denendiği kolayca görülür.
 public class Test {
 
     // Testlerde ortak kullanılan nesneler (static: main gibi static metotlardan erişebilmek için).
@@ -202,7 +202,9 @@ public class Test {
     // ------------------------------------------------------------------
     static void equalsTesti() {
         baslik("equals() OVERRIDE TESTİ");
-        Musteri kopyaAli = new Musteri("Ali Başka", "ALI@mail.com", "9999");
+        // Email'i farklı harflerle yazdık; setEmail() küçük harfe çevirdiği için ali@mail.com ile aynı olur.
+        // (Büyük I kullanmadık: dili Türkçe olan bilgisayarda toLowerCase() I harfini ı yapar.)
+        Musteri kopyaAli = new Musteri("Ali Başka", "Ali@Mail.com", "9999");
         // == iki referansın AYNI NESNE olup olmadığına bakar; equals'ı biz email'e göre yazdık.
         System.out.println("ali == kopyaAli      : " + (ali == kopyaAli));
         System.out.println("ali.equals(kopyaAli) : " + ali.equals(kopyaAli) + "  (email aynı → aynı kullanıcı)");

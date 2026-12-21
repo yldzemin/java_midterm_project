@@ -20,8 +20,9 @@ public class GirdiKontrol {
         return metin;
     }
 
-    // KAVRAM: Unchecked istisna + yeniden fırlatma – Double.parseDouble("abc") NumberFormatException fırlatır.
-    // Onu yakalayıp kullanıcının anlayacağı bir mesajla yeni bir istisna fırlatıyoruz.
+    // KAVRAM: Unchecked istisna + try-catch – Double.parseDouble("abc") NumberFormatException fırlatır.
+    // Onu yakalayıp kullanıcının anlayacağı bir mesajla YENİ bir IllegalArgumentException fırlatıyoruz.
+    // (Yakalanan istisnanın kendisini tekrar fırlatma, yani yeniden fırlatma, SiparisYonetimi.siparisVer()'dedir.)
     public static double ondalikSayiAl(TextField alan, String alanAdi) {
         String metin = metinAl(alan, alanAdi).replace(',', '.');   // "12,5" yazılırsa da kabul et
         try {

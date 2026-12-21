@@ -54,7 +54,7 @@ public class SaticiPanelController {
     // Bu sınıf SaticiPanelController'ın İÇİNDE tanımlı, isimli bir sınıftır. İç sınıf olduğu için
     // dış sınıfın private alanlarına (adAlani, fiyatAlani...) doğrudan erişebilir.
     // Görevi: tabloda bir ürün seçilince (olay) formu o ürünün bilgileriyle doldurmak.
-    // (SiparislerimController'daki ANONİM iç sınıfla karşılaştırın: orada sınıfın adı yok.)
+    // Fark: SiparislerimController'daki dinleyici ANONİM iç sınıftır, onun bir adı yoktur.
     private class UrunSecimDinleyicisi implements ChangeListener<Urun> {
         @Override
         public void changed(ObservableValue<? extends Urun> gozlenen, Urun eskiSecim, Urun yeniSecim) {

@@ -20,6 +20,6 @@
       <TextField fx:id="emailAlani" promptText="Email" />
       <PasswordField fx:id="sifreAlani" onAction="#girisYap" promptText="Şifre" />
       <Button defaultButton="true" maxWidth="Infinity" onAction="#girisYap" text="Giriş Yap" />
-      <Button maxWidth="Infinity" onAction="#kayitEkraninaGit" text="Hesabın yok mu? Kayıt Ol" />
+      <Button maxWidth="Infinity" onAction="#kayitEkraninaGit" text="Hesabınız yok mu? Kayıt Olun" />
    </children>
 </VBox>
