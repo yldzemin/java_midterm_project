@@ -87,5 +87,5 @@ Hayır. Siparişte ürünün `clone()` ile alınmış kopyası durur.
 **Şifreler neden düz metin?**
 Ders kapsamında dosyaya yazmayı göstermek için. Gerçek bir uygulamada şifreler özetlenerek (hash) saklanmalıdır.
 
-**Aramada neden `I` ve `İ` harfleri değiştiriliyor?**
-`toLowerCase()` bu harfleri bilgisayarın diline göre farklı çevirir. `kucukHarfYap()` hepsini `i` yaparak her bilgisayarda aynı sonucu verir.
+**Aramada ve email'de neden `I` ve `İ` harfleri değiştiriliyor?**
+`toLowerCase()` bu harfleri bilgisayarın diline göre farklı çevirir; dili Türkçe olan bilgisayarda "ALI" → "alı" olur. `kucukHarfYap()` (aramada) ve `Kullanici.setEmail()` önce İ, I ve ı harflerinin hepsini `i` yapar, böylece her bilgisayarda aynı sonuç çıkar.
