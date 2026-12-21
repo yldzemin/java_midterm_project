@@ -202,9 +202,9 @@ public class Test {
     // ------------------------------------------------------------------
     static void equalsTesti() {
         baslik("equals() OVERRIDE TESTİ");
-        // Email'i farklı harflerle yazdık; setEmail() küçük harfe çevirdiği için ali@mail.com ile aynı olur.
-        // (Büyük I kullanmadık: dili Türkçe olan bilgisayarda toLowerCase() I harfini ı yapar.)
-        Musteri kopyaAli = new Musteri("Ali Başka", "Ali@Mail.com", "9999");
+        // Email'i büyük harfle yazdık; setEmail() küçük harfe çevirdiği için ali@mail.com ile aynı olur
+        // (dili Türkçe olan bilgisayarda da: setEmail() I harfini önce i yapar).
+        Musteri kopyaAli = new Musteri("Ali Başka", "ALI@mail.com", "9999");
         // == iki referansın AYNI NESNE olup olmadığına bakar; equals'ı biz email'e göre yazdık.
         System.out.println("ali == kopyaAli      : " + (ali == kopyaAli));
         System.out.println("ali.equals(kopyaAli) : " + ali.equals(kopyaAli) + "  (email aynı → aynı kullanıcı)");

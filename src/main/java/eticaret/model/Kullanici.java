@@ -84,7 +84,10 @@ public abstract class Kullanici implements Kaydedilebilir {
         if (email == null || !email.contains("@")) {
             throw new IllegalArgumentException("Geçersiz email: " + email);
         }
-        this.email = email.trim().toLowerCase();
+        // Email küçük harfle saklanır. toLowerCase(), I ve İ harflerini bilgisayarın diline göre farklı çevirir
+        // (dili Türkçe olan bilgisayarda "ALI" → "alı"); bu yüzden önce İ, I ve ı harflerinin hepsini i yapıyoruz.
+        // Aramadaki UrunYonetimi.kucukHarfYap() ile aynı yöntem.
+        this.email = email.trim().replace('İ', 'i').replace('I', 'i').replace('ı', 'i').toLowerCase();
     }
 
     public String getSifre() {
